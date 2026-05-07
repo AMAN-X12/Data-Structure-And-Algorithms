@@ -1,0 +1,14 @@
+ algorithm ,arraySize ,ArrayTypr ,AverageTime(microsec) 
+,,,
+Insertion ,50,random ,2.9
+Insertion ,50,Accending ,0
+Insertion ,50,Decending ,4.4
+sortingBest ,50,random ,5
+sortingBest ,50,Accending ,3.6
+sortingBest ,50,Decending ,4
+sortingWorst ,50,random ,5.8
+sortingWorst ,50,Accending ,3
+sortingWorst,50, Decending,3.2
+BubbleSort ,50,random ,3.9
+BubbleSort ,50,Accending ,0
+BubbleSort ,50,Decending ,4.1
